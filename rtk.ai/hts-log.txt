@@ -1,0 +1,19 @@
+HTTrack3.49-2+htsswf+htsjava launched on Fri, 10 Jan 2025 13:41:44 at http://www.rtk.ai
+("C:\Program Files\WinHTTrack\httrack.exe" http://www.rtk.ai -O D:\00.RTK-Homepage\rtk.ai -F "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/110.0.0.0 Safari/537.36" )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+13:42:07	Warning: 	Moved Permanently for www.rtk.ai/upload/
+13:42:07	Warning: 	File has moved from www.rtk.ai/upload/ to https://cdn.imweb.me/upload/
+13:42:07	Error: 	"Not Found" (404) at link www.rtk.ai/Lw%3D%3D (from www.rtk.ai/)
+13:42:07	Error: 	"Not Found" (404) at link www.rtk.ai/rtk.ai (from www.rtk.ai/)
+13:42:07	Warning: 	Moved Permanently for www.rtk.ai/thumbnail/
+13:42:07	Warning: 	File has moved from www.rtk.ai/thumbnail/ to https://cdn.imweb.me/thumbnail/
+13:42:10	Error: 	"Not Found" (404) at link www.rtk.ai/Lz9tb2RlPXByaXZhY3k%3D (from www.rtk.ai/?mode=privacy)
+13:42:10	Error: 	"Not Found" (404) at link www.rtk.ai/Lz9tb2RlPXBvbGljeQ%3D%3D (from www.rtk.ai/?mode=policy)
+
+HTTrack Website Copier/3.49-2 mirror complete in 26 seconds : 56 links scanned, 49 files written (3962865 bytes overall) [599305 bytes received at 23050 bytes/sec], 3966961 bytes transferred using HTTP compression in 52 files, ratio 14%, 14.0 requests per connection
+(4 errors, 4 warnings, 0 messages)

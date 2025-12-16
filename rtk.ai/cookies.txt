@@ -1,0 +1,9 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+rtk.ai	TRUE	/	FALSE	1999999999	al	KR
+rtk.ai	TRUE	/	FALSE	1999999999	ial	deleted
+rtk.ai	TRUE	/	FALSE	1999999999	ilc_io	deleted
+rtk.ai	TRUE	/	FALSE	1999999999	IMWEBVSSID	s65jac87i1s4ca29ng85dpel05tt8l006thq7k65b0o5p3bg2jg0hoj9l5e7ijh7mhlfsasln5ae3skkjs0vfj8q7htt23er59sub13
+rtk.ai	TRUE	/	FALSE	1999999999	ISDID	deleted
+rtk.ai	TRUE	/	FALSE	1999999999	ilc	deleted
+
